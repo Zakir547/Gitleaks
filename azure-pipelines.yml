@@ -78,8 +78,8 @@ pr:
 variables:
   GITLEAKS_VERSION: '8.30.1'
   # --- set these two before enabling Stage 3 ---
-  azureServiceConnection: 'growsc'   # Azure Resource Manager service connection name
-  keyVaultName: 'azkvgitleaks'            # Key Vault name (not the URL)
+  azureServiceConnection: 'growdevops'   # Azure Resource Manager service connection name
+  keyVaultName: 'azkvgitleaks2'            # Key Vault name (not the URL)
 
 pool:
   vmImage: ubuntu-latest
